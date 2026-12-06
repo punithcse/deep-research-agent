@@ -58,7 +58,6 @@ OPENROUTER_MODEL=openai/gpt-4.1-mini
 ### 4. Run the Agent
 
 ```bash
-cd projects
 uv run python -m deep_research_agent.main
 ```
 
